@@ -1,1 +1,5 @@
 # qmatrix
+## for partial data
+```
+
+```
