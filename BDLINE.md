@@ -30,3 +30,16 @@ qz  0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18
 ```
 
 The minzoom of this data shall be at minimum 13. 
+
+## first optimization
+```javascript
+    case 'bdline':
+      f.properties = {
+        text: f.properties.name,
+        type: f.properties.type_code,
+        _file: f.properties._file
+      } 
+      f.tippecanoe.minzoom = 14
+      f.tippecanoe.maxzoom = 16
+      break
+```
