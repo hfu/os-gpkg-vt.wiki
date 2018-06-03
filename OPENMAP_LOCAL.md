@@ -100,3 +100,6 @@ Obviously, the data is not suitable for z=12 and smaller. Therefore,
 $ tippecanoe --minimum-zoom=13 -f -o local-part.mbtiles local-part.ndjson 
 For layer 0, using name "localpartndjson"
 ```
+
+# first optimization
+## 
